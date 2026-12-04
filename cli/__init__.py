@@ -1,0 +1,1 @@
+"""NetSentry command-line interface."""

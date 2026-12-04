@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --ns-bg-deep: #040406;
+  --ns-bg-mid: #0c0d11;
+  --ns-surface: rgba(20, 21, 26, 0.72);
+  --ns-surface-elevated: rgba(28, 30, 36, 0.78);
+  --ns-border: rgba(255, 255, 255, 0.11);
+  --ns-border-strong: rgba(228, 228, 231, 0.28);
+  --ns-glow-silver: rgba(255, 255, 255, 0.12);
+}
+
+html,
+body {
+  min-height: 100%;
+  background:
+    radial-gradient(ellipse 80% 50% at 15% -10%, rgba(255, 255, 255, 0.055), transparent 60%),
+    radial-gradient(ellipse 65% 45% at 88% 5%, rgba(161, 161, 170, 0.05), transparent 55%),
+    radial-gradient(ellipse 90% 60% at 50% 100%, rgba(113, 113, 122, 0.05), transparent 65%),
+    linear-gradient(180deg, #040405 0%, #0b0c0f 55%, #050507 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+.liquid-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(26, 28, 34, 0.74) 0%,
+    rgba(11, 12, 15, 0.86) 100%
+  );
+  border: 1px solid var(--ns-border);
+  box-shadow:
+    0 12px 36px -12px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.liquid-glass-interactive {
+  transition:
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.liquid-glass-interactive:hover {
+  border-color: var(--ns-border-strong);
+  box-shadow:
+    0 16px 40px -12px rgba(0, 0, 0, 0.9),
+    0 0 24px -10px rgba(255, 255, 255, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.liquid-pill-active {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(161, 161, 170, 0.1));
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 0 20px -8px rgba(255, 255, 255, 0.32);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 15, 18, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(113, 113, 122, 0.45);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

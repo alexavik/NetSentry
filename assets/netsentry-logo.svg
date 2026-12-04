@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="NetSentry Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1b3a"/>
+      <stop offset="100%" stop-color="#050a18"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="3" y="3" width="122" height="122" rx="25" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M64 20 L100 34 V62 C100 84 84 100 64 108 C44 100 28 84 28 62 V34 Z" fill="#0f2547" stroke="url(#shield)" stroke-width="4.5" stroke-linejoin="round"/>
+  <circle cx="64" cy="61" r="17" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.7"/>
+  <circle cx="64" cy="61" r="6" fill="#38bdf8"/>
+  <path d="M64 38 V44 M64 78 V84 M41 61 H47 M81 61 H87" stroke="#a5b4fc" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

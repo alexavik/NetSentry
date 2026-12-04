@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local runtime data, logs, reports, secrets
+.env
+.env.local
+.env.*.local
+data/*.db
+data/*.db-*
+data/*.sqlite*
+data/*.bak
+logs/*.log
+logs/*.jsonl
+reports/*.html
+reports/*.json
+reports/*.csv
+!data/.gitkeep
+!logs/.gitkeep
+!reports/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

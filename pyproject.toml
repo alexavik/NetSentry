@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netsentry"
+version = "1.0.0"
+description = "NetSentry — Cross-platform AI-Assisted Network Monitoring, Visibility & Defensive Threat Detection Platform by 911's LAB"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+  {name = "911's LAB"}
+]
+dependencies = [
+  "starlette>=0.38.0",
+  "uvicorn>=0.30.0",
+  "httpx>=0.27.0",
+  "sqlalchemy>=2.0.0",
+  "marshmallow>=3.21.0",
+  "click>=8.1.0",
+  "rich>=13.7.0",
+  "jinja2>=3.1.4",
+  "websockets>=12.0",
+  "python-multipart>=0.0.9",
+  "psutil>=5.9.8; sys_platform != 'android'",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.23.0",
+]
+
+[project.scripts]
+netsentry = "cli.main:cli"
+
+[tool.setuptools.packages.find]
+include = ["backend*", "cli*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
