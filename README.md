@@ -74,7 +74,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for full details.
 # Ensure Python 3, Node.js, and pnpm are installed in Termux:
 # pkg install python nodejs-lts pnpm git
 
-git clone <your-repo-url> NetSentry
+git clone https://github.com/alexavik/NetSentry.git
 cd NetSentry
 
 python3 -m venv .venv
@@ -87,6 +87,9 @@ cd frontend && pnpm install && pnpm build && cd ..
 ### Linux (Ubuntu / Debian / Arch / Fedora)
 
 ```bash
+git clone https://github.com/alexavik/NetSentry.git
+cd NetSentry
+
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/pip install --no-deps -e .
@@ -97,6 +100,9 @@ cd frontend && pnpm install && pnpm build && cd ..
 ### Windows 10 / 11 (PowerShell)
 
 ```powershell
+git clone https://github.com/alexavik/NetSentry.git
+cd NetSentry
+
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 .venv\Scripts\pip install --no-deps -e .
